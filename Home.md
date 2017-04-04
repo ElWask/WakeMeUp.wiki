@@ -1,0 +1,8 @@
+HELLO & WELCOME the WakeMeUp wiki!☺
+This page is dedicated to the open source mobile application named WakeMeUp
+
+This project is constantly in progress
+The features are : 
+  - Program an alarm that will show us the day's task
+  - Program a task with a title, a description and a contact
+  - Hidden part textToSpeech
